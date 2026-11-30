@@ -1,27 +1,27 @@
 # Neon Tokyo Data Coverage Review
 
-Generated: 2026-11-27T19:26:48+00:00
+Generated: 2026-11-30T23:21:48+00:00
 DuckDB: `data/cache/neon_tokyo_jp.duckdb`
 DuckDB exists: **True**
 
 ## Canonical DuckDB Metadata
 
 - Metadata table exists: True
-- DB size MB: 2728.262
+- DB size MB: 2839.012
 
 | Key | Value | Updated At |
 |---|---|---|
-| `artifact_kind` | github-release-asset | 2026-11-23T01:32:08.759119 |
-| `asset_name` | neon_tokyo_jp_latest.duckdb.zst | 2026-11-23T01:32:08.762028 |
-| `build_id` | 45094570978-1 | 2026-11-23T01:32:08.750348 |
-| `generated_at` | 2026-11-23T01:32:08+00:00 | 2026-11-23T01:32:08.748575 |
-| `release_tag` | ai-arena-duckdb-latest | 2026-11-23T01:32:08.760583 |
-| `schema_version` | neon_tokyo_duckdb_state_v1 | 2026-11-23T01:32:08.744545 |
-| `source_ref` | refs/heads/main | 2026-11-23T01:32:08.757651 |
-| `source_run_attempt` | 1 | 2026-11-23T01:32:08.754768 |
-| `source_run_id` | 45094570978 | 2026-11-23T01:32:08.753380 |
-| `source_sha` | 985da3a096fd9dba0b97d2b73e7556416243f7fb | 2026-11-23T01:32:08.756205 |
-| `source_workflow` | AI Arena JP fundamentals refresh | 2026-11-23T01:32:08.751931 |
+| `artifact_kind` | github-release-asset | 2026-11-30T02:37:44.745434 |
+| `asset_name` | neon_tokyo_jp_latest.duckdb.zst | 2026-11-30T02:37:44.749296 |
+| `build_id` | 46341295819-1 | 2026-11-30T02:37:44.733372 |
+| `generated_at` | 2026-11-30T02:37:44+00:00 | 2026-11-30T02:37:44.730918 |
+| `release_tag` | ai-arena-duckdb-latest | 2026-11-30T02:37:44.747421 |
+| `schema_version` | neon_tokyo_duckdb_state_v1 | 2026-11-30T02:37:44.726413 |
+| `source_ref` | refs/heads/main | 2026-11-30T02:37:44.743466 |
+| `source_run_attempt` | 1 | 2026-11-30T02:37:44.739638 |
+| `source_run_id` | 46341295819 | 2026-11-30T02:37:44.737633 |
+| `source_sha` | a2aaaad2cd0eff2b5e51a8ad5b2057f31eba93ca | 2026-11-30T02:37:44.741586 |
+| `source_workflow` | AI Arena JP fundamentals refresh | 2026-11-30T02:37:44.735550 |
 
 ## Executive Warnings
 
@@ -108,12 +108,12 @@ DuckDB exists: **True**
 
 | Field | Coverage | Count |
 |---|---:|---:|
-| `market_cap_jpy` | 98.603% | 847 |
-| `per` | 94.179% | 809 |
+| `market_cap_jpy` | 98.719% | 848 |
+| `per` | 94.412% | 811 |
 | `pbr` | 98.719% | 848 |
-| `psr` | 97.788% | 840 |
-| `roe_pct` | 95.343% | 819 |
-| `roa_pct` | 94.994% | 816 |
+| `psr` | 97.905% | 841 |
+| `roe_pct` | 95.576% | 821 |
+| `roa_pct` | 95.343% | 819 |
 | `operating_margin_pct` | 98.719% | 848 |
 | `dividend_yield_pct` | 98.37% | 845 |
 
