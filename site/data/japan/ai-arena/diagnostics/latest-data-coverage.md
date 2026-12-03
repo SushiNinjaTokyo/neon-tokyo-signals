@@ -1,6 +1,6 @@
 # Neon Tokyo Data Coverage Review
 
-Generated: 2026-12-02T07:54:38+00:00
+Generated: 2026-12-03T12:32:45+00:00
 DuckDB: `data/cache/neon_tokyo_jp.duckdb`
 DuckDB exists: **True**
 
@@ -36,7 +36,7 @@ DuckDB exists: **True**
 - DuckDB unique tickers: 859
 - Suspicious tickers: 0
 - CSV `jp_duckdb_trial_300`: exists=True rows=859 suspicious=0
-- CSV `jp_index_universe`: exists=True rows=836 suspicious=0
+- CSV `jp_index_universe`: exists=True rows=844 suspicious=0
 - CSV `legacy_universe_jp`: exists=True rows=36 suspicious=0
 
 ## Prices
@@ -174,7 +174,7 @@ DuckDB exists: **True**
 ## Repo Artifact Size
 
 - site/data files: 76
-- site/data total MB: 17.664
+- site/data total MB: 17.67
 - prices latest MB: 0.34
 - dated prices JSON count: 1
 
